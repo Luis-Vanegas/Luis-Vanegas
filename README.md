@@ -1,72 +1,58 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Luis Ríos Vanegas — banner animado" />
+<img src="assets/banner.svg" width="100%" alt="Luis Ríos Vanegas, desarrollador de software en Medellín" />
 
-<a href="https://github.com/Luis-Vanegas">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C7A4F5&center=true&vCenter=true&width=640&lines=Construyo+prototipos+web+con+IA;Automatizaci%C3%B3n+%7C+Power+Platform;Next.js+%7C+TypeScript+%7C+Python;Hecho+en+Medell%C3%ADn%2C+Colombia" alt="Typing SVG" />
-</a>
+**Desarrollo web · Automatización · Datos**
 
-<img src="https://komarev.com/ghpvc/?username=Luis-Vanegas&label=Visitas&color=c7a4f5&style=flat-square" alt="visitas" />
+[Portafolio](https://github.com/Luis-Vanegas/mi-portafolio) · [Correo](mailto:luis2020sj@gmail.com) · [Repositorios](https://github.com/Luis-Vanegas?tab=repositories)
+
+<img src="https://komarev.com/ghpvc/?username=Luis-Vanegas&amp;label=Visitas&amp;color=c7a4f5&amp;style=flat-square" alt="Visitas al perfil" />
 
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## `$ whoami`
+## `whoami`
+
+Soy **Luis Vanegas**, técnico en desarrollo de software en **Medellín, Colombia**. Construyo aplicaciones web, tableros de seguimiento y automatizaciones para equipos que necesitan organizar información, detectar pendientes y tomar decisiones.
+
+## `cat enfoque.md`
+
+- **Desarrollo web.** Interfaces con React, Next.js y TypeScript para consultar y actualizar información desde el celular o el computador.
+- **Datos y automatización.** Scripts en Python, flujos con Power Platform y tableros con mapas e indicadores.
+- **Visión por computador.** Exploro cómo usar cámaras para detectar caídas, evaluar vías y hacer seguimiento de obras.
+
+## `ls proyectos/`
+
+### Constelaciones · Manrique
+
+Una vitrina digital donde vecinos de la Comuna 3 pueden encontrar negocios y oficios de su barrio. El proyecto obtuvo el **primer puesto en Territorio INN 2026, Comuna 3 – Manrique**.
+
+[Abrir Constelaciones](https://territorio-inn-2026-manrique.vercel.app) · [Ver código](https://github.com/Luis-Vanegas/territorio-inn-2026-manrique)
+
+| Proyecto | Qué hace |
+| --- | --- |
+| [Proyectos Sociales](https://github.com/Luis-Vanegas/Proyectos_sociales) | Reúne avances e indicadores de programas sociales de Medellín en un tablero con mapa por comuna. |
+| [Seguimiento de Obras](https://github.com/Luis-Vanegas/webseguimiento) | Registra visitas, fotos, alertas y recorridos GPS para comparar lo observado en campo con el avance reportado. |
+| [HackLab Game](https://github.com/Luis-Vanegas/hacklab-game) | Juego de terminal en el navegador para aprender fundamentos de ciberseguridad en escenarios simulados. |
+
+## `cat stack.md`
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,python,postgres,supabase,vercel,git&amp;theme=dark" alt="TypeScript, React, Next.js, Python, PostgreSQL, Supabase, Vercel y Git" />
+
+**Web** · TypeScript, React y Next.js  
+**Datos y automatización** · Python, PostgreSQL, Supabase y Power Platform  
+**Despliegue y control de versiones** · Vercel y Git
+
+## `git log`
 
 <div align="center">
 
-<img src="assets/whoami.svg" width="85%" alt="Terminal: whoami — Luis Alberto Ríos Vanegas" />
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=Luis-Vanegas&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="Estadísticas de GitHub de Luis-Vanegas" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luis-Vanegas&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Lenguajes más usados en los repositorios públicos" />
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+[Ver actividad y contribuciones en GitHub](https://github.com/Luis-Vanegas#contribution-graph)
 
-## `$ cat tech-stack.yaml`
-
-**Lenguajes y frameworks**
-
-<img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,html,css,tailwind&theme=dark" alt="lenguajes" />
-
-**Datos, backend y despliegue**
-
-<img src="https://skillicons.dev/icons?i=postgres,supabase,vercel,git,github,vscode&theme=dark" alt="herramientas" />
-
-**Automatización y herramientas**
-
-![Power Platform](https://img.shields.io/badge/Power%20Platform-742774?style=for-the-badge&logo=powerapps&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-d97757?style=for-the-badge&logo=anthropic&logoColor=white)
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## `$ git log --pinned`
-
-| Proyecto | Descripción |
-|---|---|
-| [**territorio-inn-2026-manrique**](https://github.com/Luis-Vanegas/territorio-inn-2026-manrique) | Propuesta para la convocatoria Territorio INN 2026 (Comuna 3 - Manrique) |
-| [**mi-portafolio**](https://github.com/Luis-Vanegas/mi-portafolio) | Mi portafolio personal |
-| [**Proyectos_sociales**](https://github.com/Luis-Vanegas/Proyectos_sociales) | Indicadores y datos de proyectos sociales |
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## `$ github --stats`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Luis-Vanegas&show_icons=true&theme=transparent&title_color=c7a4f5&icon_color=f78ca0&text_color=cfcfd6&hide_border=true" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luis-Vanegas&layout=compact&theme=transparent&title_color=c7a4f5&text_color=cfcfd6&hide_border=true" alt="lenguajes top" />
-
-</div>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## `$ connect --socials`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Luis--Vanegas-1a1a22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Luis-Vanegas)
-[![Correo](https://img.shields.io/badge/Correo-luis2020sj%40gmail.com-f78ca0?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luis2020sj@gmail.com)
-
-</div>
-
-<img src="assets/footer.svg" width="100%" alt="Hecho con mucho café desde Medellín" />
+<img src="assets/footer.svg" width="100%" alt="" />
