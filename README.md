@@ -1,18 +1,28 @@
-# Luis Vanegas
+<div align="center">
 
-**Desarrollo web, automatización y datos · Medellín, Colombia**
+<img src="assets/banner.svg" width="100%" alt="Luis Ríos Vanegas, desarrollador de software en Medellín" />
 
-Soy técnico en desarrollo de software. Construyo aplicaciones, tableros y automatizaciones que ayudan a los equipos a organizar información y hacer seguimiento. También experimento con visión por computador. Fuera del código, me gustan el anime y los videojuegos.
+**Desarrollo web · Automatización · Datos**
 
-[Mi portafolio](https://github.com/Luis-Vanegas/mi-portafolio) · [Correo](mailto:luis2020sj@gmail.com) · [Repositorios](https://github.com/Luis-Vanegas?tab=repositories)
+[Portafolio](https://github.com/Luis-Vanegas/mi-portafolio) · [Correo](mailto:luis2020sj@gmail.com) · [Repositorios](https://github.com/Luis-Vanegas?tab=repositories)
 
-## Mi espacio técnico
+<img src="https://komarev.com/ghpvc/?username=Luis-Vanegas&amp;label=Visitas&amp;color=c7a4f5&amp;style=flat-square" alt="Visitas al perfil" />
 
-[![Conoce LARV-DEV, mi portafolio técnico, ilustrado con LARV y el Metrocable de Medellín](https://raw.githubusercontent.com/LARV-DEV/LARV-DEV/main/larv-dev-puente.jpg)](https://github.com/LARV-DEV)
+</div>
 
-En [LARV-DEV](https://github.com/LARV-DEV) comparto proyectos de software, automatización, IA aplicada y aprendizaje en ciberseguridad.
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## Proyectos destacados
+## `whoami`
+
+Soy **Luis Vanegas**, técnico en desarrollo de software en **Medellín, Colombia**. Construyo aplicaciones web, tableros de seguimiento y automatizaciones para equipos que necesitan organizar información, detectar pendientes y tomar decisiones.
+
+## `cat enfoque.md`
+
+- **Desarrollo web.** Interfaces con React, Next.js y TypeScript para consultar y actualizar información desde el celular o el computador.
+- **Datos y automatización.** Scripts en Python, flujos con Power Platform y tableros con mapas e indicadores.
+- **Visión por computador.** Exploro cómo usar cámaras para detectar caídas, evaluar vías y hacer seguimiento de obras.
+
+## `ls proyectos/`
 
 ### Constelaciones · Manrique
 
@@ -26,10 +36,23 @@ Una vitrina digital donde vecinos de la Comuna 3 pueden encontrar negocios y ofi
 | [Seguimiento de Obras](https://github.com/Luis-Vanegas/webseguimiento) | Registra visitas, fotos, alertas y recorridos GPS para comparar lo observado en campo con el avance reportado. |
 | [HackLab Game](https://github.com/Luis-Vanegas/hacklab-game) | Juego de terminal en el navegador para aprender fundamentos de ciberseguridad en escenarios simulados. |
 
-## Herramientas
+## `cat stack.md`
 
-**Web:** TypeScript, React y Next.js  
-**Datos y automatización:** Python, PostgreSQL, Supabase y Power Platform  
-**Despliegue y versiones:** Vercel y Git
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,python,postgres,supabase,vercel,git&amp;theme=dark" alt="TypeScript, React, Next.js, Python, PostgreSQL, Supabase, Vercel y Git" />
+
+**Web** · TypeScript, React y Next.js  
+**Datos y automatización** · Python, PostgreSQL, Supabase y Power Platform  
+**Despliegue y control de versiones** · Vercel y Git
+
+## `git log`
+
+<div align="center">
+
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=Luis-Vanegas&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="Estadísticas de GitHub de Luis-Vanegas" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luis-Vanegas&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Lenguajes más usados en los repositorios públicos" />
+
+</div>
 
 [Ver actividad y contribuciones en GitHub](https://github.com/Luis-Vanegas#contribution-graph)
+
+<img src="assets/footer.svg" width="100%" alt="" />
