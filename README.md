@@ -20,7 +20,7 @@ Soy **Luis Vanegas**, técnico en desarrollo de software en **Medellín, Colombi
 
 - **Desarrollo web.** Interfaces con React, Next.js y TypeScript para consultar y actualizar información desde el celular o el computador.
 - **Datos y automatización.** Scripts en Python, flujos con Power Platform y tableros con mapas e indicadores.
-- **Visión por computador.** Exploro cómo usar cámaras para detectar caídas, evaluar vías y hacer seguimiento de obras.
+- **Proyectos comerciales y ciberseguridad.** Mis desarrollos comerciales de ciberseguridad e IA aplicada viven organizados en [@LARV-DEV](https://github.com/LARV-DEV); aquí mantengo mi trabajo web, sector público, automatización y proyectos personales.
 
 ## `ls proyectos/`
 
